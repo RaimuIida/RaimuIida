@@ -2,13 +2,13 @@
 
 #### 🌱 Learning: 
   - Languages: Rust
-  - Frameworks: Dioxus, Tailwind CSS (daisyUI)
+  - Frameworks: Dioxus, Tailwind CSS
   - i18n: Fluent
 
 #### 🌲 Learned: 
   - Languages: TypeScript, JavaScript, Java, Dart, PHP, C, C#, Objective-C, SQL, VHDL
   - Frameworks: React, Next.js, CakePHP, ASP.NET
-  - Libraries: Bootstrap, jQuery
+  - Libraries: Redux, Bootstrap, jQuery
 
 <!--
 **RaimuIida/RaimuIida** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
